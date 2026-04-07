@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoapAV | Enterprise Endpoint Security</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+        
+        nav {
+            padding: 40px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .brand {
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 6px;
+            color: #ff6600;
+        }
+        
+        .labs-tag {
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: #252525;
+            text-transform: uppercase;
+        }
+
+        main {
+            height: calc(100vh - 200px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .logo-container {
+            width: 140px;
+            height: 140px;
+            margin-bottom: 40px;
+            transition: opacity 0.3s ease;
+        }
+
+        .logo-img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            filter: grayscale(1) brightness(1.5); /* Более строгий вид */
+        }
+
+        h1 {
+            font-size: clamp(32px, 6vw, 72px);
+            font-weight: 700;
+            letter-spacing: -2px;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        p {
+            font-size: 15px;
+            color: #666;
+            max-width: 520px;
+            line-height: 1.6;
+            margin-bottom: 50px;
+            font-weight: 300;
+        }
+
+        .download-btn {
+            background-color: transparent;
+            color: #fff;
+            padding: 18px 50px;
+            text-decoration: none;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            transition: all 0.2s ease;
+            border: 1px solid #333;
+        }
+
+        .download-btn:hover {
+            background-color: #fff;
+            color: #000;
+            border-color: #fff;
+        }
+
+        footer {
+            position: fixed;
+            bottom: 40px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+        }
+
+        .stat-item { text-align: center; }
+        .stat-label { display: block; font-size: 8px; color: #222; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 5px; }
+        .stat-value { font-size: 10px; color: #444; font-weight: 600; font-family: 'Courier New', monospace; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="brand">SOAPAV</div>
+        <div class="labs-tag">AFIXER LABS INFRASTRUCTURE</div>
+    </nav>
+
+    <main>
+        <div class="logo-container">
+            <!-- Убедись, что файл называется logo.png -->
+            <img src="logo.png" alt="SoapAV Core" class="logo-img">
+        </div>
+
+        <h1>Advanced Protection.</h1>
+        <p>Интеллектуальная система мониторинга и предотвращения вторжений. SoapAV Endpoint Security обеспечивает стабильность критической инфраструктуры предприятия.</p>
+        
+        <a href="soapAV installer.zip" class="download-btn">Get Build 4.0.0_L</a>
+    </main>
+
+    <footer>
+        <div class="stat-item">
+            <span class="stat-label">System Integrity</span>
+            <span class="stat-value">Verified</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">Deployment</span>
+            <span class="stat-value">Global</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-label">Protocol</span>
+            <span class="stat-value">AES-256/AFIXER</span>
+        </div>
+    </footer>
+
+</body>
+</html>
